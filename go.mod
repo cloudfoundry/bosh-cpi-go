@@ -3,7 +3,7 @@ module github.com/cloudfoundry/bosh-cpi-go
 go 1.26.12
 
 require (
-	github.com/cloudfoundry/bosh-utils v0.0.679
+	github.com/cloudfoundry/bosh-utils v0.0.681
 	github.com/onsi/ginkgo/v2 v2.36.0
 	github.com/onsi/gomega v1.45.0
 )
